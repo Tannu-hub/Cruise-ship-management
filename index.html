@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="login-container">
+    <h2>Login</h2>
+    <form>
+      <label>Email</label>
+      <input type="email" required autocomplete="off">
+
+      <label>Password</label>
+      <input type="password" required autocomplete="new-password">
+
+      <label>Role</label>
+      <select>
+        <option value="admin">Admin</option>
+        <option value="supervisor">Supervisor</option>
+        <option value="voyager">Voyager</option>
+        <option value="manager">Manager</option>
+        <option value="headcook">Head Cook</option>
+      </select>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+  
+  <!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+<!-- Config & Logger -->
+<script src="js/firebase-config.js"></script>
+<script src="js/logger.js"></script>
+
+<!-- Auth functions for login -->
+<script src="js/auth.js"></script>  
+</body>
+</html>

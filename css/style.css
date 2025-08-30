@@ -1,0 +1,252 @@
+
+/* -----------------------common css-------------------------- */
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: #333;
+}
+/* =====================================================================================
+               --------------------index.html css---------------------
+  ======================================================================================*/
+.login-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #3b82f6;
+}
+
+.login-container label {
+  display: block;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.login-container input,
+.login-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.login-container button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #3b82f6;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #2563eb;
+}
+
+
+/* =================================================================================================
+                                      ###   admin.html css  ###
+  ================================================================================================= */
+
+ body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header {
+  background: #3b82f6;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  background: #2563eb;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+header nav a:hover {
+  background: #1e40af;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form input, form select, form button {
+  display: block;
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+}
+
+form button {
+  background: #06b6d4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #0891b2;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+table th {
+  background: #3b82f6;
+  color: white;
+}
+
+/*==================================================================================================
+                              ###  supervisor.html css    ###
+================================================================================================== */
+
+
+ body {
+  font-family: Arial, sans-serif;
+  background: #eef;
+}
+
+header {
+  background: #06b6d4;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  background: #0891b2;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+header nav a:hover {
+  background: #0e7490;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+table th {
+  background: #06b6d4;
+  color: white;
+}
+
+/* ==========================================================================================
+                 -------------------Manager.html css ---------------------------
+   ==========================================================================================*/
+
+ .manager-page {
+  background: #ede9fe;
+}
+
+.manager-page header {
+  background: #7c3aed;
+  color: white;
+}
+
+.manager-page section {
+  background: #f5f3ff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #a78bfa;
+}
+
+/* ===========================================================================================
+                    ---------------------Head cook . html css -------------------
+  ============================================================================================ */
+
+  .headcook-page {
+  background: #fff7ed;
+}
+
+.headcook-page header {
+  background: #d97706;
+  color: white;
+}
+
+.headcook-page section {
+  background: #fffbeb;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #fb923c;
+}
+
+/*========================================================================================
+             ----------------- Voyager.html css -------------------                        
+  ========================================================================================= */
+  .voyager-page {
+  background: #e0f2fe;
+}
+
+.voyager-page header {
+  background: #0284c7;
+  color: white;
+}
+
+.voyager-page section {
+  background: #f0f9ff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #38bdf8;
+}

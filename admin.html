@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admin page</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>User Management</h2>
+      <form>
+        <input type="text" placeholder="Enter user name">
+        <select>
+          <option>Voyager</option>
+          <option>Supervisor</option>
+          <option>Manager</option>
+          <option>Head Cook</option>
+        </select>
+        <button>Add User</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>All Users</h2>
+      <table>
+        <tr><th>ID</th>
+            <th>Name</th>
+            <th>Role</th>
+        </tr>
+        <tr><td>1</td>
+            <td>Tannu</td>
+            <td>Supervisor</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+  <!------------------------------------ js link ------------------- -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+<script src="js/firebase-config.js"></script>
+<script src="js/logger.js"></script>
+
+<!-- Admin functions -->
+<script src="js/admin.js"></script>
+</body>
+</html>
